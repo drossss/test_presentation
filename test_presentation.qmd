@@ -11,6 +11,10 @@ editor: visual
 
 Quarto enables you to weave together content and executable code into a finished presentation. To learn more about Quarto presentations see <https://quarto.org/docs/presentations/>.
 
+## About me
+
+My name is Dean 
+
 ## Bullets
 
 When you click the **Render** button a document will be generated that includes:
